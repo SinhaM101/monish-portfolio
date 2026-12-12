@@ -60,7 +60,7 @@ function TableauVisual() {
   );
 }
 
-function HiveBridgeVisual() {
+function HiveIcebergVisual() {
   return (
     <div className="rounded-2xl border border-[#27272A] bg-[#0F0F11] p-4 sm:p-5">
       <div className="flex items-center gap-2 text-[11px] uppercase tracking-[0.24em] text-[#71717A] mb-4">
@@ -151,7 +151,7 @@ export function Experience() {
                 <div className="flex-1">
                   <p className="text-sm font-medium uppercase tracking-[0.24em] text-[#71717A] mb-1">PNC Financial Services</p>
                   <div className="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-2">
-                    <h3 className="text-xl font-semibold text-white tracking-[-0.01em]">Software Engineer</h3>
+                    <h3 className="text-xl font-semibold text-white tracking-[-0.01em]">Backend Software Engineer (Part-Time)</h3>
                     <div className="text-sm text-[#71717A] whitespace-nowrap">June 2026 – Present</div>
                   </div>
                   <p className="mt-1 text-sm text-[#A1A1AA]">Part-time since fall 2026, following a full-time summer internship</p>
@@ -162,9 +162,9 @@ export function Experience() {
                 {[
                   'Built reusable enterprise metadata discovery libraries for Oracle, Teradata, and Alation, covering metadata retrieval, schema exploration, relationship discovery, and DDL extraction.',
                   'Built a Spring Boot REST API that exposes Oracle metadata through a canonical contract, with normalized table relationships, key constraints, and indexes.',
-                  'Built an MCP (Model Context Protocol) server with FastMCP that connects all databases to AI agents, with namespace-based tooling and enterprise authentication controls.',
+                  'Built a Python MCP server (FastMCP) connecting Azure AI Foundry to four database platforms (Oracle, Teradata, Impala, MongoDB) as a shared, governed access layer for PNC\'s AI tools.',
                   'Implemented database integration components (Oracle JDBC, Teradata, SQLAlchemy) with connection pooling and schema introspection.',
-                  'Working on deployment of Java microservices to OpenShift/Kubernetes with Helm charts (in progress).',
+                  'Built a Java 21 Spring Boot metadata API with JWT/OAuth2 security, deployed to Red Hat OpenShift using Helm and Jenkins CI/CD.',
                 ].map((bullet) => (
                   <li key={bullet} className="flex gap-3 text-[#A1A1AA] leading-relaxed">
                     <span className="mt-[0.6em] h-1.5 w-1.5 flex-shrink-0 rounded-full bg-cyan-400" />
@@ -195,11 +195,12 @@ export function Experience() {
                 </div>
 
                 <div>
-                  <h4 className="text-2xl font-semibold text-white mb-1 tracking-[-0.02em]">HiveBridge</h4>
-                  <p className="mb-3 text-xs font-medium uppercase tracking-[0.2em] text-[#A1A1AA]">AI-powered Hive-to-Iceberg migration engine</p>
+                  <h4 className="text-2xl font-semibold text-white mb-1 tracking-[-0.02em]">Hive-to-Iceberg Migration Engine</h4>
+                  <p className="mb-3 text-xs font-medium uppercase tracking-[0.2em] text-[#A1A1AA]">PNC project • AI-powered Hive-to-Iceberg migration</p>
                   <p className="text-[#A1A1AA] leading-relaxed max-w-2xl">
-                    Delivered over $2M in vendor cost savings by developing a Java 21 code conversion engine that migrated legacy Hive workloads to Iceberg-compatible Spark SQL using Azure AI Foundry.
+                    Avoided a $2M vendor migration quote by developing a Java 21 code conversion engine that migrated legacy Hive workloads to Iceberg-compatible Spark SQL using Azure AI Foundry.
                   </p>
+                  <p className="mt-3 text-sm text-[#A1A1AA] max-w-2xl">Supported PNC&apos;s First Bank conversion.</p>
                 </div>
 
                 <div className="flex flex-wrap gap-2">
@@ -212,7 +213,7 @@ export function Experience() {
 
                 <div className="flex flex-wrap gap-3">
                   {[
-                    { label: '$2M+', value: 'vendor savings' },
+                    { label: '$2M', value: 'vendor migration quote avoided' },
                     { label: 'Java 21', value: 'conversion engine' },
                     { label: 'Automated', value: 'lineage extraction' },
                   ].map((metric) => (
@@ -232,7 +233,7 @@ export function Experience() {
                 </Link>
               </div>
 
-              <HiveBridgeVisual />
+              <HiveIcebergVisual />
             </div>
           </div>
 
@@ -243,7 +244,7 @@ export function Experience() {
                   <PNCLogo className="w-12 h-12 flex-shrink-0" />
                   <div>
                     <p className="text-sm font-medium uppercase tracking-[0.24em] text-[#71717A] mb-1">PNC Financial Services</p>
-                    <h3 className="text-xl font-semibold text-white tracking-[-0.01em]">Full-Stack Software Engineer • Continued Part-Time</h3>
+                    <h3 className="text-xl font-semibold text-white tracking-[-0.01em]">Backend Software Engineer (Part-Time)</h3>
                   </div>
                 </div>
 
@@ -295,7 +296,7 @@ export function Experience() {
                   <PNCLogo className="w-12 h-12 flex-shrink-0" />
                   <div>
                     <p className="text-sm font-medium uppercase tracking-[0.24em] text-[#71717A] mb-1">PNC Financial Services</p>
-                    <h3 className="text-xl font-semibold text-white tracking-[-0.01em]">Full-Stack Software Engineer • Continued Part-Time</h3>
+                    <h3 className="text-xl font-semibold text-white tracking-[-0.01em]">Backend Software Engineer (Part-Time)</h3>
                   </div>
                 </div>
 

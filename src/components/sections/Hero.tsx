@@ -18,7 +18,7 @@ export function Hero() {
               Monish Sinha
             </h1>
             <p className="text-xl sm:text-2xl text-[#A1A1AA] mb-6 font-normal tracking-[-0.01em]">
-              Software Engineer @ PNC • Data Science @ CWRU
+              Backend Software Engineer @ PNC • Data Science @ CWRU
             </p>
             <p className="text-base sm:text-lg text-[#71717A] mb-10 leading-relaxed max-w-lg">
               Backend and platform engineer at PNC, working part-time while finishing my Data Science degree at CWRU (May 2027). I build metadata services, database integrations, and AI tooling for enterprise systems.
@@ -31,8 +31,8 @@ export function Hero() {
                 <div className="text-sm text-[#71717A]">enterprise roles and internships</div>
               </div>
               <div>
-                <div className="text-2xl font-semibold text-white">$2M+</div>
-                <div className="text-sm text-[#71717A]">vendor savings delivered</div>
+                <div className="text-2xl font-semibold text-white">$2M</div>
+                <div className="text-sm text-[#71717A]">vendor migration quote avoided</div>
               </div>
               <div>
                 <div className="text-sm font-mono text-[#A1A1AA] font-medium">Java • Python</div>
@@ -49,7 +49,7 @@ export function Hero() {
                 View Projects
               </Link>
               <a
-                href="/Sinha.Monish.pdf?updated=20261029"
+                href="/Monish.Sinha.pdf?updated=20261212"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 px-6 py-3 border border-[#27272A] text-white rounded-full text-sm font-medium hover:bg-[#18181B] transition-all duration-200"

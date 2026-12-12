@@ -86,7 +86,7 @@ const projects: Record<string, Project> = {
   },
   "pnc-hive-iceberg-migration": {
     id: "pnc-hive-iceberg-migration",
-    title: "HiveBridge",
+    title: "Hive-to-Iceberg Migration Engine",
     subtitle: "AI-Powered Hive-to-Iceberg Migration Engine",
     description:
       "Built a Java 21 conversion engine using Azure AI Foundry to migrate legacy Hive SQL into Iceberg-compatible Spark SQL while automatically extracting table lineage for modernization.",
@@ -94,7 +94,7 @@ const projects: Record<string, Project> = {
       "This project centered on a Java 21 orchestration engine I built to modernize legacy Hive assets at scale. The engine ingested Hive SQL and metadata, analyzed dependencies, and used Azure AI Foundry as an AI-powered transformation component to generate Iceberg-compatible Spark SQL while extracting automated table lineage for downstream migration readiness.",
     technologies: ["Java 21", "Azure AI Foundry", "Spark SQL", "Hive", "Iceberg", "Table Lineage", "Data Migration"],
     highlights: [
-      "$2M+ vendor cost savings",
+      "Avoided a $2M vendor migration quote",
       "Automated Hive-to-Spark conversion",
       "Table dependency extraction",
       "Java-led orchestration workflow",
@@ -107,7 +107,7 @@ const projects: Record<string, Project> = {
       "Delivered a Java-driven migration engine for legacy Hive modernization",
       "Generated Iceberg-compatible Spark SQL from legacy Hive logic",
       "Automated table-lineage extraction for migration planning",
-      "Enabled more than $2M in vendor cost savings",
+      "Avoided a $2M vendor migration quote",
     ],
     icon: <Database className="h-8 w-8" />,
     color: "from-cyan-500 to-indigo-600",
@@ -323,7 +323,7 @@ export default async function ProjectPage({
             { value: "24/7", label: "Scheduled reliability" },
           ]
         : [
-            { value: "$2M+", label: "Vendor savings" },
+            { value: "$2M", label: "Vendor quote avoided" },
             { value: "Java 21", label: "Core engine" },
             { value: "Automated", label: "Lineage extraction" },
             { value: "Iceberg", label: "Target output" },
@@ -437,7 +437,7 @@ export default async function ProjectPage({
                   </div>
                   <div className="mt-6 rounded-2xl border border-emerald-400/30 bg-emerald-500/10 p-4 text-center">
                     <p className="text-sm uppercase tracking-[0.2em] text-emerald-300">Business impact</p>
-                    <p className="mt-2 text-2xl font-bold text-emerald-200">$2M+ vendor cost savings</p>
+                    <p className="mt-2 text-2xl font-bold text-emerald-200">Avoided a $2M vendor migration quote</p>
                   </div>
                 </div>
               </div>
