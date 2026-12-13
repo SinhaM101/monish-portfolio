@@ -18,7 +18,8 @@ export function About() {
               Experience
             </h3>
             <ul className="space-y-3 text-[#A1A1AA] leading-relaxed">
-              <li>Backend Software Engineer (Part-Time) – PNC Financial Services</li>
+              <li>Technology Analyst Intern – PNC Financial Services (Summer 2026)</li>
+              <li>Backend Software Engineer (Part-Time, since Sep 2026) – PNC Financial Services</li>
               <li>AI Governance Intern – Sherwin-Williams</li>
               <li>AI workflows, data pipelines, enterprise automation</li>
             </ul>
