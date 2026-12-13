@@ -2,16 +2,10 @@ import React from "react";
 import {
   siPython,
   siApachespark,
-  siPandas,
-  siNumpy,
   siLinux,
   siGit,
-  siGithub,
-  siTailwindcss,
-  siR,
-  siScikitlearn,
 } from "simple-icons/icons";
-import { BarChart3, Cloud, FileSpreadsheet, Database, Bot, Palette } from "lucide-react";
+import { Database, Bot } from "lucide-react";
 
 interface SimpleIcon {
   path: string;
@@ -32,50 +26,67 @@ function SiIcon({ icon, className = "w-4 h-4" }: { icon: SimpleIcon; className?:
 
 const toolkitCategories = [
   {
-    category: "Programming & Data",
+    category: "Languages",
     skills: [
-      { name: "Java", icon: null, iconType: null, description: null },
       { name: "Python", icon: siPython, iconType: "si" as const, description: "Automation, ML, and backend workflows" },
       { name: "SQL", icon: Database, iconType: "lucide" as const, description: "Data modeling and analytics queries" },
+      { name: "Java", icon: null, iconType: null, description: null },
+      { name: "PowerShell", icon: null, iconType: null, description: null },
       { name: "JavaScript", icon: null, iconType: null, description: null },
     ],
   },
   {
-    category: "Frameworks & Web",
+    category: "Data",
+    skills: [
+      { name: "Apache Spark", icon: siApachespark, iconType: "si" as const, description: "Distributed data pipelines" },
+      { name: "Spark SQL", icon: null, iconType: null, description: null },
+      { name: "Apache Iceberg", icon: null, iconType: null, description: null },
+      { name: "Apache Hive", icon: null, iconType: null, description: null },
+      { name: "Oracle", icon: null, iconType: null, description: null },
+      { name: "Teradata", icon: null, iconType: null, description: null },
+      { name: "Impala", icon: null, iconType: null, description: null },
+    ],
+  },
+  {
+    category: "Frameworks & Tools",
     skills: [
       { name: "Spring Boot", icon: null, iconType: null, description: null },
+      { name: "FastAPI", icon: null, iconType: null, description: null },
+      { name: "FastMCP", icon: null, iconType: null, description: null },
       { name: "Node.js", icon: null, iconType: null, description: null },
-      { name: "Tailwind CSS", icon: siTailwindcss, iconType: "si" as const, description: null },
-    ],
-  },
-  {
-    category: "AI & Data",
-    skills: [
-      { name: "Azure AI Foundry", icon: null, iconType: null, description: "LLM workflow automation" },
-      { name: "Microsoft Copilot Studio", icon: Bot, iconType: "lucide" as const, description: null },
-      { name: "Apache Spark", icon: siApachespark, iconType: "si" as const, description: "Distributed data pipelines" },
-      { name: "Apache Iceberg", icon: null, iconType: null, description: null },
-      { name: "LLM Applications", icon: null, iconType: null, description: null },
-    ],
-  },
-  {
-    category: "Developer Tools",
-    skills: [
       { name: "Git", icon: siGit, iconType: "si" as const, description: null },
-      { name: "GitHub", icon: siGithub, iconType: "si" as const, description: null },
-      { name: "Bitbucket", icon: null, iconType: null, description: null },
-      { name: "Jira", icon: null, iconType: null, description: null },
       { name: "Maven", icon: null, iconType: null, description: null },
       { name: "Linux", icon: siLinux, iconType: "si" as const, description: null },
+      { name: "Jira & Bitbucket APIs", icon: null, iconType: null, description: null },
     ],
   },
   {
-    category: "Concepts",
+    category: "Cloud & DevOps",
     skills: [
-      { name: "REST APIs", icon: null, iconType: null, description: null },
-      { name: "Data Pipelines", icon: null, iconType: null, description: null },
-      { name: "AI Governance", icon: null, iconType: null, description: null },
-      { name: "Responsible AI", icon: null, iconType: null, description: null },
+      { name: "Red Hat OpenShift", icon: null, iconType: null, description: null },
+      { name: "Kubernetes", icon: null, iconType: null, description: null },
+      { name: "Helm", icon: null, iconType: null, description: null },
+      { name: "Jenkins", icon: null, iconType: null, description: null },
+      { name: "Docker", icon: null, iconType: null, description: null },
+    ],
+  },
+  {
+    category: "Security & Observability",
+    skills: [
+      { name: "OAuth2", icon: null, iconType: null, description: null },
+      { name: "JWT", icon: null, iconType: null, description: null },
+      { name: "CyberArk", icon: null, iconType: null, description: null },
+      { name: "RBAC", icon: null, iconType: null, description: null },
+      { name: "OpenTelemetry", icon: null, iconType: null, description: null },
+    ],
+  },
+  {
+    category: "AI & Agents",
+    skills: [
+      { name: "Azure AI Foundry", icon: null, iconType: null, description: "LLM workflow automation" },
+      { name: "Model Context Protocol", icon: null, iconType: null, description: null },
+      { name: "LLM Applications", icon: null, iconType: null, description: null },
+      { name: "Microsoft Copilot Studio", icon: Bot, iconType: "lucide" as const, description: null },
     ],
   },
 ];

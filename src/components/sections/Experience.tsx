@@ -2,6 +2,27 @@ import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import Image from "next/image";
 
+function PartTimeStack() {
+  return (
+    <div className="rounded-2xl border border-[#27272A] bg-[#0F0F11] p-4 sm:p-5">
+      <div className="flex items-center gap-2 text-[11px] uppercase tracking-[0.24em] text-[#71717A] mb-4">
+        <span className="h-2 w-2 rounded-full bg-cyan-400" />
+        Tech Stack
+      </div>
+      <div className="space-y-3 text-sm">
+        <div className="rounded-xl border border-[#27272A] bg-[#18181B] px-3 py-2 text-[#D4D4D8]">Oracle · Teradata · Alation</div>
+        <div className="flex justify-center text-[#71717A]">↓</div>
+        <div className="rounded-xl border border-cyan-500/30 bg-cyan-500/10 px-3 py-2 text-cyan-200">Metadata libraries · Spring Boot REST API</div>
+        <div className="flex justify-center text-[#71717A]">↓</div>
+        <div className="rounded-xl border border-cyan-500/30 bg-cyan-500/10 px-3 py-2 text-cyan-200">Python MCP server (FastMCP)</div>
+        <div className="flex justify-center text-[#71717A]">↓</div>
+        <div className="rounded-xl border border-[#27272A] bg-[#18181B] px-3 py-2 text-[#D4D4D8]">Azure AI Foundry · AI tools</div>
+        <div className="rounded-xl border border-[#27272A] bg-[#121216] px-3 py-2 text-[#A1A1AA]">Deploy: Red Hat OpenShift · Helm · Jenkins CI/CD</div>
+      </div>
+    </div>
+  );
+}
+
 function PNCVisual() {
   return (
     <div className="rounded-2xl border border-[#27272A] bg-[#0F0F11] p-4 sm:p-5">
@@ -152,9 +173,9 @@ export function Experience() {
                   <p className="text-sm font-medium uppercase tracking-[0.24em] text-[#71717A] mb-1">PNC Financial Services</p>
                   <div className="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-2">
                     <h3 className="text-xl font-semibold text-white tracking-[-0.01em]">Backend Software Engineer (Part-Time)</h3>
-                    <div className="text-sm text-[#71717A] whitespace-nowrap">June 2026 – Present</div>
+                    <div className="text-sm text-[#71717A] whitespace-nowrap">Sep 2026 – Present</div>
                   </div>
-                  <p className="mt-1 text-sm text-[#A1A1AA]">Part-time since fall 2026, following a full-time summer internship</p>
+                  <p className="mt-1 text-sm text-[#A1A1AA]">Part-time since Sep 2026, same team and manager as my summer 2026 internship</p>
                 </div>
               </div>
 
@@ -180,6 +201,8 @@ export function Experience() {
                   </span>
                 ))}
               </div>
+
+              <PartTimeStack />
             </div>
           </div>
 
@@ -244,7 +267,7 @@ export function Experience() {
                   <PNCLogo className="w-12 h-12 flex-shrink-0" />
                   <div>
                     <p className="text-sm font-medium uppercase tracking-[0.24em] text-[#71717A] mb-1">PNC Financial Services</p>
-                    <h3 className="text-xl font-semibold text-white tracking-[-0.01em]">Backend Software Engineer (Part-Time)</h3>
+                    <h3 className="text-xl font-semibold text-white tracking-[-0.01em]">Technology Analyst Intern</h3>
                   </div>
                 </div>
 
@@ -296,7 +319,7 @@ export function Experience() {
                   <PNCLogo className="w-12 h-12 flex-shrink-0" />
                   <div>
                     <p className="text-sm font-medium uppercase tracking-[0.24em] text-[#71717A] mb-1">PNC Financial Services</p>
-                    <h3 className="text-xl font-semibold text-white tracking-[-0.01em]">Backend Software Engineer (Part-Time)</h3>
+                    <h3 className="text-xl font-semibold text-white tracking-[-0.01em]">Technology Analyst Intern</h3>
                   </div>
                 </div>
 
